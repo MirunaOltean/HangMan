@@ -1,0 +1,59 @@
+﻿<Window x:Class="HangMan.Views.StatisticsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HangMan.Views"
+        xmlns:ctx="clr-namespace:HangMan.ViewModels"
+        mc:Ignorable="d"
+        Title="StatisticsWindow" Height="450" Width="813.2">
+    <Window.DataContext>
+        <ctx:StatisticsWindowVM/>
+    </Window.DataContext>
+    <Grid Margin="0,0,3.4,0">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="71*"/>
+
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="42"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="27"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Label Grid.Row="0"  Content="Statistics for all players registered" HorizontalAlignment="Left" VerticalAlignment="Center" Width="343" FontSize="16" FontFamily="Lucida Handwriting" Height="42" Margin="0,0,0,30" Grid.RowSpan="2"/>
+        <DataGrid Grid.Row="2" Height="30"  HorizontalAlignment="Left"  Margin="103,0,-0.8,0" VerticalAlignment="Top"   AutoGenerateColumns="False" Grid.ColumnSpan="2" Grid.RowSpan="2" Width="701">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="All Categories"  Width="120"/>
+                <DataGridTextColumn Header="Movies"  Width="80"/>
+                <DataGridTextColumn Header="Countries"  Width="100"/>
+                <DataGridTextColumn Header="Cities" Width="100"/>
+                <DataGridTextColumn Header="Colors"  Width="100"/>
+                <DataGridTextColumn Header="Subjects"  Width="100"/>
+                <DataGridTextColumn Header="Languages"  Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <DataGrid Grid.Row="2" ItemsSource="{Binding Categories}" AutoGenerateColumns="false" Margin="0,27,-0.8,0" Grid.RowSpan="2">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Name" Binding="{Binding Item1}" Width="100"/>
+                <DataGridTextColumn Header="Wins" Binding="{Binding Item2[0].Wins}" Width="60"/>
+                <DataGridTextColumn Header="Looses" Binding="{Binding Item2[0].Looses}" Width="60"/>
+                <DataGridTextColumn Header="Wins" Binding="{Binding Item2[1].Wins}" Width="40"/>
+                <DataGridTextColumn Header="Looses" Binding="{Binding Item2[1].Looses}" Width="40"/>
+                <DataGridTextColumn Header="Wins" Binding="{Binding Item2[2].Wins}" Width="50"/>
+                <DataGridTextColumn Header="Looses" Binding="{Binding Item2[2].Looses}" Width="50"/>
+                <DataGridTextColumn Header="Wins" Binding="{Binding Item2[3].Wins}" Width="50"/>
+                <DataGridTextColumn Header="Looses" Binding="{Binding Item2[3].Looses}" Width="50"/>
+                <DataGridTextColumn Header="Wins" Binding="{Binding Item2[4].Wins}" Width="50"/>
+                <DataGridTextColumn Header="Looses" Binding="{Binding Item2[4].Looses}" Width="50"/>
+                <DataGridTextColumn Header="Wins" Binding="{Binding Item2[5].Wins}" Width="50"/>
+                <DataGridTextColumn Header="Looses" Binding="{Binding Item2[5].Looses}" Width="50"/>
+                <DataGridTextColumn Header="Wins" Binding="{Binding Item2[6].Wins}" Width="50"/>
+                <DataGridTextColumn Header="Looses" Binding="{Binding Item2[6].Looses}" Width="50"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Label Content="C  a  t  e  g  o  r  i  e  s" Margin="103,0.4,0.6,0" Grid.Row="1" VerticalAlignment="Top" Height="30" HorizontalContentAlignment="Center" FontSize="20" FontWeight="Bold" Padding="5,0,5,5" BorderBrush="#FF060404"/>
+        <Label Content="Players" HorizontalAlignment="Left" Margin="0,0.4,0,0" Grid.Row="1" VerticalAlignment="Top" Height="30" Width="98" HorizontalContentAlignment="Center" Padding="5,-1,5,5" FontSize="22" FontWeight="Bold"/>
+
+    </Grid>
+</Window>

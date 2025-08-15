@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31729.503
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HangMan", "HangMan.csproj", "{EE194C86-D09A-451C-B573-ADE151993DFB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{58FD223E-19E3-409B-8515-4D8CA855BE8A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE194C86-D09A-451C-B573-ADE151993DFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE194C86-D09A-451C-B573-ADE151993DFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE194C86-D09A-451C-B573-ADE151993DFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE194C86-D09A-451C-B573-ADE151993DFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B6711A10-5E7A-4DEB-A173-F6A3DD6F2985}
+	EndGlobalSection
+EndGlobal
